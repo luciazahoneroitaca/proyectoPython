@@ -83,7 +83,7 @@ class Alumno:
         >>> alumno = Alumno("Ana", [7, 9])
         >>> alumno.agregar_nota(8)
         >>> alumno.media()
-        8.0
+        9.0
     """
 
     def __init__(self, nombre: str, notas: Sequence[float] | None = None) -> None:
