@@ -17,7 +17,14 @@ Example:
 
 
 def calcular_media(notas: Sequence[float]) -> float:
-   
+    """Caluclar la media de la nota de los alumnos.
+
+    Args:
+        notas: lista con las notas de los alumnos.
+
+    Returns:
+        una nota de tipo float
+    """
     if not notas:
             raise ValueError("La lista de notas no puede estar vacía")
     return round(sum(notas) / len(notas), 2)
@@ -59,7 +66,7 @@ def clasificar_nota(nota: float) -> str:
         >>> clasificar_nota(7.5)
         'Notable'
         >>> clasificar_nota(3)
-        'Suspens'
+        'Suspenso'
     """
     if not 0 <= nota <= 10:
         raise ValueError("La nota debe estar entre 0 y 10")
@@ -83,7 +90,7 @@ class Alumno:
         >>> alumno = Alumno("Ana", [7, 9])
         >>> alumno.agregar_nota(8)
         >>> alumno.media()
-        9.0
+        8.0
     """
 
     def __init__(self, nombre: str, notas: Sequence[float] | None = None) -> None:
